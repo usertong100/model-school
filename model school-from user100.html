@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="km">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Model School Assessment</title>
+		<link
+			rel="icon"
+			href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23197d76'/%3E%3Cpath d='M16 5 5 10v3h22v-3L16 5Zm-8 11v7l8 4 8-4v-7H8Z' fill='white'/%3E%3C/svg%3E"
+		/>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<aside class="sidebar">
+			<div class="brand">
+				<div class="brand-mark" aria-hidden="true">
+					<svg viewBox="0 0 36 36">
+						<path
+							d="M18 4 4 11v3h28v-3L18 4Zm-9 13v9l9 5 9-5v-9H9Zm3 2h3v7l-3-2v-5Zm6 0h3v7l-3 2v-9Zm6 0h3v5l-3 2v-7Z"
+						/>
+					</svg>
+				</div>
+				<div>
+					<strong>Model School</strong>
+					<span>ប្រព័ន្ធវាយតម្លៃសាលា</span>
+				</div>
+			</div>
+
+			<nav class="nav" aria-label="Primary navigation">
+				<button class="nav-item active" data-view="overview">
+					<svg viewBox="0 0 24 24">
+						<path
+							d="M3 13h8V3H3v10Zm0 8h8v-6H3v6Zm10 0h8v-10h-8v10Zm0-18v6h8V3h-8Z"
+						/>
+					</svg>
+					<span>ទិដ្ឋភាពរួម</span>
+				</button>
+				<button class="nav-item" data-view="standards">
+					<svg viewBox="0 0 24 24">
+						<path
+							d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-8 14H7v-2h4v2Zm0-4H7v-2h4v2Zm0-4H7V7h4v2Zm6 8h-4v-2h4v2Zm0-4h-4v-2h4v2Zm0-4h-4V7h4v2Z"
+						/>
+					</svg>
+					<span>ស្តង់ដាវាយតម្លៃ</span>
+				</button>
+				<button class="nav-item" data-view="documents">
+					<svg viewBox="0 0 24 24">
+						<path
+							d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm0 2.5L17.5 8H14V4.5ZM8 12h8v2H8v-2Zm0 4h8v2H8v-2Zm0-8h3v2H8V8Z"
+						/>
+					</svg>
+					<span>ឯកសារភស្តុតាង</span>
+				</button>
+				<button class="nav-item" data-view="reports">
+					<svg viewBox="0 0 24 24">
+						<path
+							d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM9 17H7v-7h2v7Zm4 0h-2V7h2v10Zm4 0h-2v-4h2v4Z"
+						/>
+					</svg>
+					<span>របាយការណ៍</span>
+				</button>
+			</nav>
+
+			<div class="sidebar-footer">
+				<button class="nav-item">
+					<svg viewBox="0 0 24 24">
+						<path
+							d="M19.43 12.98c.04-.32.07-.65.07-.98s-.03-.66-.08-.98l2.11-1.65a.5.5 0 0 0 .12-.64l-2-3.46a.5.5 0 0 0-.61-.22l-2.49 1a7.3 7.3 0 0 0-1.69-.98L14.5 2.42A.49.49 0 0 0 14 2h-4a.49.49 0 0 0-.49.42l-.38 2.65c-.61.25-1.18.59-1.69.98l-2.49-1a.49.49 0 0 0-.61.22l-2 3.46a.5.5 0 0 0 .12.64l2.11 1.65c-.04.32-.08.66-.08.98s.03.66.08.98l-2.11 1.65a.5.5 0 0 0-.12.64l2 3.46c.12.22.37.31.61.22l2.49-1c.51.4 1.08.73 1.69.98l.38 2.65A.49.49 0 0 0 10 22h4c.25 0 .46-.18.49-.42l.38-2.65c.61-.25 1.18-.58 1.69-.98l2.49 1c.24.09.49 0 .61-.22l2-3.46a.5.5 0 0 0-.12-.64l-2.11-1.65ZM12 15.5A3.5 3.5 0 1 1 12 8a3.5 3.5 0 0 1 0 7.5Z"
+						/>
+					</svg>
+					<span>ការកំណត់</span>
+				</button>
+				<div class="profile">
+					<div class="avatar">ស</div>
+					<div>
+						<strong>សុខ សុភា</strong><span>អ្នកគ្រប់គ្រងសាលា</span>
+					</div>
+					<button class="icon-button" aria-label="More">•••</button>
+				</div>
+			</div>
+		</aside>
+
+		<main class="main">
+			<header class="topbar">
+				<div class="breadcrumbs">
+					<span>គម្រោងវាយតម្លៃ</span><b>›</b
+					><strong id="breadcrumbTitle">ទិដ្ឋភាពរួម</strong>
+				</div>
+				<div class="top-actions">
+					<button
+						class="icon-button notification"
+						aria-label="Notifications"
+					>
+						<svg viewBox="0 0 24 24">
+							<path
+								d="M18 16v-5a6 6 0 0 0-5-5.91V4a1 1 0 1 0-2 0v1.09A6 6 0 0 0 6 11v5l-2 2v1h16v-1l-2-2Zm-8 4a2 2 0 0 0 4 0h-4Z"
+							/>
+						</svg>
+						<i></i>
+					</button>
+					<button class="year-button">
+						<svg viewBox="0 0 24 24">
+							<path
+								d="M19 4h-1V2h-2v2H8V2H6v2H5a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3Zm1 15H4V9h16v10Z"
+							/></svg
+						>ឆ្នាំសិក្សា ២០២៦
+					</button>
+				</div>
+			</header>
+
+			<div class="content">
+				<section id="overviewView" class="view active">
+					<div class="page-heading">
+						<div>
+							<p class="eyebrow">ការវាយតម្លៃសាលាបឋមសិក្សា</p>
+							<h1>ទិដ្ឋភាពរួម</h1>
+						</div>
+						<button class="primary-button" id="continueButton">
+							បន្តវាយតម្លៃ <span>→</span>
+						</button>
+					</div>
+
+					<div class="stats-grid">
+						<article class="stat-card progress-card">
+							<div class="stat-head">
+								<span>វឌ្ឍនភាពវាយតម្លៃ</span
+								><span class="trend good">+៨%</span>
+							</div>
+							<div class="progress-body">
+								<div class="ring" style="--progress: 72">
+									<span>72%</span>
+								</div>
+								<div>
+									<strong id="completedCount">51 / 70</strong
+									><span>សូចនាករបានបញ្ចប់</span>
+								</div>
+							</div>
+						</article>
+						<article class="stat-card">
+							<div class="stat-head">
+								<span>ពិន្ទុសរុប</span
+								><span class="icon-well green"
+									><svg viewBox="0 0 24 24">
+										<path
+											d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6Z"
+										/></svg
+								></span>
+							</div>
+							<div class="metric">
+								<strong id="averageScore">4.2</strong
+								><small>/ 5.0</small>
+							</div>
+							<div class="meter"><i style="width: 84%"></i></div>
+						</article>
+						<article class="stat-card">
+							<div class="stat-head">
+								<span>ឯកសារភស្តុតាង</span
+								><span class="icon-well blue"
+									><svg viewBox="0 0 24 24">
+										<path
+											d="M14 2H6a2 2 0 0 0-2 2v16h16V8l-6-6Zm0 2.5L17.5 8H14V4.5ZM8 12h8v2H8v-2Zm0 4h8v2H8v-2Z"
+										/></svg
+								></span>
+							</div>
+							<div class="metric">
+								<strong id="documentCount">38</strong
+								><small>ឯកសារ</small>
+							</div>
+							<p class="stat-note">
+								<span class="dot amber"></span>៦
+								ឯកសាររង់ចាំផ្ទៀងផ្ទាត់
+							</p>
+						</article>
+						<article class="stat-card">
+							<div class="stat-head">
+								<span>ប្រធានបទដែលត្រូវកែ</span
+								><span class="icon-well red"
+									><svg viewBox="0 0 24 24">
+										<path
+											d="M12 2 1 21h22L12 2Zm1 14h-2v2h2v-2Zm0-6h-2v4h2V10Z"
+										/></svg
+								></span>
+							</div>
+							<div class="metric">
+								<strong id="needsAttention">4</strong
+								><small>សូចនាករ</small>
+							</div>
+							<p class="stat-note">
+								<span class="dot red-dot"></span
+								>ត្រូវបំពេញក្នុងរយៈពេល ១៤ថ្ងៃ
+							</p>
+						</article>
+					</div>
+
+					<div class="dashboard-grid">
+						<article class="panel standards-panel">
+							<div class="panel-header">
+								<div>
+									<h2>ស្តង់ដាវាយតម្លៃ</h2>
+									<p>វឌ្ឍនភាពតាម ៣ ស្តង់ដាសំខាន់</p>
+								</div>
+								<button
+									class="text-button"
+									data-view-link="standards"
+								>
+									មើលទាំងអស់ →
+								</button>
+							</div>
+							<div
+								id="standardCards"
+								class="standard-cards"
+							></div>
+						</article>
+						<article class="panel recent-panel">
+							<div class="panel-header">
+								<div>
+									<h2>សកម្មភាពថ្មីៗ</h2>
+									<p>បច្ចុប្បន្នភាពចុងក្រោយ</p>
+								</div>
+							</div>
+							<div class="activity-list">
+								<div class="activity">
+									<div class="activity-icon upload">
+										<svg viewBox="0 0 24 24">
+											<path
+												d="M11 16V7.83L8.41 10.41 7 9l5-5 5 5-1.41 1.41L13 7.83V16h-2Zm-7 4v-2h16v2H4Z"
+											/>
+										</svg>
+									</div>
+									<div>
+										<strong
+											>បានផ្ទុករបាយការណ៍សរុបឆ្នាំ</strong
+										><span>ឯកសារភស្តុតាង • ៣០ នាទីមុន</span>
+									</div>
+								</div>
+								<div class="activity">
+									<div class="activity-icon check">
+										<svg viewBox="0 0 24 24">
+											<path
+												d="m9 16.17-3.59-3.58L4 14l5 5L20 8l-1.41-1.41L9 16.17Z"
+											/>
+										</svg>
+									</div>
+									<div>
+										<strong>បានផ្ទៀងផ្ទាត់ស្តង់ដាទី១</strong
+										><span
+											>ចំណុចលទ្ធផលសិក្សា • ម្សិលមិញ</span
+										>
+									</div>
+								</div>
+								<div class="activity">
+									<div class="activity-icon edit">
+										<svg viewBox="0 0 24 24">
+											<path
+												d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25ZM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83Z"
+											/>
+										</svg>
+									</div>
+									<div>
+										<strong>បានកែតម្រូវសូចនាករ ៦.១</strong
+										><span
+											>ការគ្រប់គ្រងគ្រូបង្រៀន •
+											២ថ្ងៃមុន</span
+										>
+									</div>
+								</div>
+							</div>
+						</article>
+					</div>
+				</section>
+
+				<section id="standardsView" class="view">
+					<div class="page-heading">
+						<div>
+							<p class="eyebrow">តារាងវាយតម្លៃ</p>
+							<h1>ស្តង់ដាវាយតម្លៃ</h1>
+						</div>
+						<button class="primary-button" id="exportButton">
+							នាំចេញ <span>↗</span>
+						</button>
+					</div>
+					<div class="toolbar">
+						<label class="search-box"
+							><svg viewBox="0 0 24 24">
+								<path
+									d="M9.5 3a6.5 6.5 0 1 0 4.03 11.6L18.5 19.5 20 18l-4.97-4.9A6.5 6.5 0 0 0 9.5 3Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z"
+								/></svg
+							><input
+								id="searchInput"
+								type="search"
+								placeholder="ស្វែងរកសូចនាករ..."
+						/></label>
+						<select id="standardFilter">
+							<option value="all">ស្តង់ដាទាំងអស់</option>
+						</select>
+					</div>
+					<div class="table-panel">
+						<div class="table-head">
+							<span>លេខ</span><span>សូចនាករ</span
+							><span>មធ្យោបាយផ្ទៀងផ្ទាត់</span><span>ឯកសារ</span
+							><span>ពិន្ទុ</span><span></span>
+						</div>
+						<div id="indicatorTable" class="indicator-table"></div>
+					</div>
+				</section>
+
+				<section id="documentsView" class="view">
+					<div class="page-heading">
+						<div>
+							<p class="eyebrow">បណ្ណសារប្រព័ន្ធ</p>
+							<h1>ឯកសារភស្តុតាង</h1>
+						</div>
+						<button class="primary-button" id="uploadButton">
+							ផ្ទុកឯកសារ <span>+</span>
+						</button>
+					</div>
+					<div class="empty-panel">
+						<div class="empty-icon">📁</div>
+						<h2>គ្រប់គ្រងឯកសារភស្តុតាង</h2>
+						<p>
+							បង្ហាញ និងគ្រប់គ្រងឯកសារពាក់ព័ន្ធនឹងសូចនាករវាយតម្លៃ
+						</p>
+						<button class="secondary-button" id="uploadButton2">
+							ជ្រើសរើសឯកសារ
+						</button>
+					</div>
+				</section>
+
+				<section id="reportsView" class="view">
+					<div class="page-heading">
+						<div>
+							<p class="eyebrow">សรุបលទ្ធផល</p>
+							<h1>របាយការណ៍វាយតម្លៃ</h1>
+						</div>
+						<button class="primary-button" id="printButton">
+							បោះពុម្ពរបាយការណ៍ <span>↗</span>
+						</button>
+					</div>
+					<div class="empty-panel">
+						<div class="empty-icon">📊</div>
+						<h2>របាយការណ៍សង្ខេបកំពុងត្រៀម</h2>
+						<p>
+							របាយការណ៍នឹងរួមបញ្ចូលពិន្ទុ សតិប្បធាន
+							និងការណែនាំកែលម្អ
+						</p>
+					</div>
+				</section>
+			</div>
+		</main>
+
+		<div class="modal-backdrop" id="modalBackdrop" hidden>
+			<div
+				class="modal"
+				role="dialog"
+				aria-modal="true"
+				aria-labelledby="modalTitle"
+			>
+				<button class="modal-close" id="modalClose" aria-label="Close">
+					×
+				</button>
+				<p class="eyebrow">កំណត់លទ្ធផល</p>
+				<h2 id="modalTitle">សូចនាករ</h2>
+				<div class="modal-indicator" id="modalIndicator"></div>
+				<label class="field-label">ពិន្ទុវាយតម្លៃ</label>
+				<div class="score-options" id="scoreOptions">
+					<button data-score="5">5</button
+					><button data-score="4">4</button
+					><button data-score="3">3</button
+					><button data-score="2">2</button
+					><button data-score="1">1</button
+					><button data-score="0">0</button>
+				</div>
+				<label class="field-label" for="noteInput">កំណត់ចំណាំ</label>
+				<textarea
+					id="noteInput"
+					rows="4"
+					placeholder="បន្ថែមមតិយោបល់..."
+				></textarea>
+				<div class="modal-actions">
+					<button class="secondary-button" id="cancelModal">
+						បោះបង់</button
+					><button class="primary-button" id="saveModal">
+						រក្សាទុក
+					</button>
+				</div>
+			</div>
+		</div>
+		<input type="file" id="fileInput" hidden multiple />
+		<script src="app.js"></script>
+	</body>
+</html>
