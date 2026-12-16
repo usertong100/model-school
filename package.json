@@ -10,6 +10,7 @@
     "lint": "node --check server.js && node --check app.js"
   },
   "dependencies": {
+    "@google/genai": "^3.10.0",
     "express": "^5.3.0"
   }
 }

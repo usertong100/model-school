@@ -3,7 +3,25 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Model School Assessment</title>
+		<title>ស្តង់ដាសាលាបឋមសិក្សាគំរូ PLP-MSS ២០២៦-២០២៧</title>
+		<meta
+			name="description"
+			content="ប្រព័ន្ធស្វ័យវាយតម្លៃស្តង់ដាសាលាបឋមសិក្សាគំរូ ៥ ស្តង់ដា ២៩ ថត និង ៧០ សូចនាករ ភ្ជាប់ AI ស្វែងរក ផលិតឯកសារភស្តុតាង និងកែអក្ខរាវិរុទ្ធខ្មែរ។"
+		/>
+		<meta
+			property="og:title"
+			content="ស្តង់ដាសាលាបឋមសិក្សាគំរូ PLP-MSS ២០២៦-២០២៧"
+		/>
+		<meta
+			property="og:description"
+			content="ប្រព័ន្ធស្វ័យវាយតម្លៃស្តង់ដាសាលាបឋមសិក្សាគំរូ ៥ ស្តង់ដា ២៩ ថត និង ៧០ សូចនាករ ភ្ជាប់ AI ស្វែងរក ផលិតឯកសារភស្តុតាង និងកែអក្ខរាវិរុទ្ធខ្មែរ។"
+		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Kantumruy+Pro:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
 		<link
 			rel="icon"
 			href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23197d76'/%3E%3Cpath d='M16 5 5 10v3h22v-3L16 5Zm-8 11v7l8 4 8-4v-7H8Z' fill='white'/%3E%3C/svg%3E"
@@ -21,8 +39,8 @@
 					</svg>
 				</div>
 				<div>
-					<strong>Model School</strong>
-					<span>ប្រព័ន្ធវាយតម្លៃសាលា</span>
+					<strong>PLP-MSS គំរូ</strong>
+					<span>ស្តង់ដាសាលាបឋមសិក្សា</span>
 				</div>
 			</div>
 
@@ -41,15 +59,15 @@
 							d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-8 14H7v-2h4v2Zm0-4H7v-2h4v2Zm0-4H7V7h4v2Zm6 8h-4v-2h4v2Zm0-4h-4v-2h4v2Zm0-4h-4V7h4v2Z"
 						/>
 					</svg>
-					<span>ស្តង់ដាវាយតម្លៃ</span>
+					<span>ស្តង់ដាវាយតម្លៃ (៧០)</span>
 				</button>
 				<button class="nav-item" data-view="documents">
 					<svg viewBox="0 0 24 24">
 						<path
-							d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm0 2.5L17.5 8H14V4.5ZM8 12h8v2H8v-2Zm0 4h8v2H8v-2Zm0-8h3v2H8V8Z"
+							d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-2Zm4 8h2v2h-2v2h-2v-2h-2v-2h2v-2h2v2Z"
 						/>
 					</svg>
-					<span>ឯកសារភស្តុតាង</span>
+					<span>ថត២៩ និង AI ឯកសារ</span>
 				</button>
 				<button class="nav-item" data-view="reports">
 					<svg viewBox="0 0 24 24">
@@ -57,25 +75,33 @@
 							d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM9 17H7v-7h2v7Zm4 0h-2V7h2v10Zm4 0h-2v-4h2v4Z"
 						/>
 					</svg>
-					<span>របាយការណ៍</span>
+					<span>របាយការណ៍ផ្លូវការ</span>
 				</button>
 			</nav>
 
 			<div class="sidebar-footer">
-				<button class="nav-item">
+				<button class="nav-item" id="openSchoolSettingsBtn">
 					<svg viewBox="0 0 24 24">
 						<path
 							d="M19.43 12.98c.04-.32.07-.65.07-.98s-.03-.66-.08-.98l2.11-1.65a.5.5 0 0 0 .12-.64l-2-3.46a.5.5 0 0 0-.61-.22l-2.49 1a7.3 7.3 0 0 0-1.69-.98L14.5 2.42A.49.49 0 0 0 14 2h-4a.49.49 0 0 0-.49.42l-.38 2.65c-.61.25-1.18.59-1.69.98l-2.49-1a.49.49 0 0 0-.61.22l-2 3.46a.5.5 0 0 0 .12.64l2.11 1.65c-.04.32-.08.66-.08.98s.03.66.08.98l-2.11 1.65a.5.5 0 0 0-.12.64l2 3.46c.12.22.37.31.61.22l2.49-1c.51.4 1.08.73 1.69.98l.38 2.65A.49.49 0 0 0 10 22h4c.25 0 .46-.18.49-.42l.38-2.65c.61-.25 1.18-.58 1.69-.98l2.49 1c.24.09.49 0 .61-.22l2-3.46a.5.5 0 0 0-.12-.64l-2.11-1.65ZM12 15.5A3.5 3.5 0 1 1 12 8a3.5 3.5 0 0 1 0 7.5Z"
 						/>
 					</svg>
-					<span>ការកំណត់</span>
+					<span>ព័ត៌មានសាលារៀន</span>
 				</button>
 				<div class="profile">
-					<div class="avatar">ស</div>
+					<div class="avatar" id="sidebarAvatar">ន</div>
 					<div>
-						<strong>សុខ សុភា</strong><span>អ្នកគ្រប់គ្រងសាលា</span>
+						<strong id="sidebarPrincipal">នាយកសាលា</strong>
+						<span id="sidebarSchool">សាលាបឋមសិក្សាគំរូ</span>
 					</div>
-					<button class="icon-button" aria-label="More">•••</button>
+					<button
+						class="icon-button"
+						id="profileEditBtn"
+						aria-label="កែសម្រួលព័ត៌មានសាលា"
+						title="កែសម្រួលព័ត៌មានសាលា"
+					>
+						✎
+					</button>
 				</div>
 			</div>
 		</aside>
@@ -83,111 +109,185 @@
 		<main class="main">
 			<header class="topbar">
 				<div class="breadcrumbs">
-					<span>គម្រោងវាយតម្លៃ</span><b>›</b
+					<span>PLP-MSS ២០២៦-២០២៧</span><b>›</b
 					><strong id="breadcrumbTitle">ទិដ្ឋភាពរួម</strong>
 				</div>
 				<div class="top-actions">
 					<button
-						class="icon-button notification"
-						aria-label="Notifications"
+						class="secondary-button compact-btn"
+						id="topGuideBtn"
+						type="button"
+					>
+						📖 សៀវភៅស្តង់ដា
+					</button>
+					<button
+						class="year-button"
+						id="topSchoolYearBtn"
+						type="button"
 					>
 						<svg viewBox="0 0 24 24">
 							<path
-								d="M18 16v-5a6 6 0 0 0-5-5.91V4a1 1 0 1 0-2 0v1.09A6 6 0 0 0 6 11v5l-2 2v1h16v-1l-2-2Zm-8 4a2 2 0 0 0 4 0h-4Z"
+								d="M19 4h-1V2h-2v2H8V2H6v2H5a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3Zm1 15H4V9h16v10Z"
 							/>
 						</svg>
-						<i></i>
-					</button>
-					<button class="year-button">
-						<svg viewBox="0 0 24 24">
-							<path
-								d="M19 4h-1V2h-2v2H8V2H6v2H5a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3Zm1 15H4V9h16v10Z"
-							/></svg
-						>ឆ្នាំសិក្សា ២០២៦
+						<span id="topYearLabel">ឆ្នាំសិក្សា 2026-2027</span>
 					</button>
 				</div>
 			</header>
 
 			<div class="content">
+				<!-- VIEW 1: OVERVIEW -->
 				<section id="overviewView" class="view active">
 					<div class="page-heading">
 						<div>
-							<p class="eyebrow">ការវាយតម្លៃសាលាបឋមសិក្សា</p>
+							<p class="eyebrow">
+								ទម្រង់ស្វ័យរង្វាយតម្លៃស្តង់ដាសាលាបឋមសិក្សាគំរូ
+							</p>
 							<h1>ទិដ្ឋភាពរួម</h1>
 						</div>
-						<button class="primary-button" id="continueButton">
-							បន្តវាយតម្លៃ <span>→</span>
-						</button>
+						<div class="heading-actions">
+							<button
+								class="secondary-button"
+								id="openStudioFromOverviewBtn"
+								type="button"
+							>
+								✨ AI ស្វែងរក និងផលិតឯកសារ
+							</button>
+							<button
+								class="primary-button"
+								id="continueButton"
+								type="button"
+							>
+								បន្តវាយតម្លៃ <span>→</span>
+							</button>
+						</div>
 					</div>
+
+					<section class="school-banner" aria-label="ព័ត៌មានសាលារៀន">
+						<div class="school-banner-top">
+							<div class="school-banner-title">
+								<div class="school-emblem">🏫</div>
+								<div>
+									<div class="banner-tags">
+										<span class="tag-badge">សាលាស្តង់ដា</span>
+										<span class="tag-badge subtle">បឋមសិក្សា • ៥ ស្តង់ដា • ៧០ សូចនាករ • ២៩ ថត</span>
+									</div>
+									<h2 id="bannerSchoolName">សាលាបឋមសិក្សាគំរូ</h2>
+								</div>
+							</div>
+							<div class="banner-actions">
+								<button
+									class="secondary-button compact-btn"
+									id="editSchoolBannerBtn"
+									type="button"
+								>
+									✎ កែសម្រួលសាលា
+								</button>
+								<button
+									class="secondary-button compact-btn"
+									id="goReportBannerBtn"
+									type="button"
+								>
+									📊 មើលរបាយការណ៍
+								</button>
+							</div>
+						</div>
+						<div class="school-meta-grid">
+							<div class="meta-cell">
+								<span class="meta-label">លេខកូដសាលា</span>
+								<strong id="bannerSchoolCode">មិនទាន់កំណត់</strong>
+							</div>
+							<div class="meta-cell">
+								<span class="meta-label">ឆ្នាំសិក្សា</span>
+								<strong id="bannerAcademicYear">2026-2027</strong>
+							</div>
+							<div class="meta-cell">
+								<span class="meta-label">ទីតាំងបច្ចុប្បន្ន</span>
+								<strong id="bannerLocation">សូមកំណត់ភូមិសាស្ត្រសាលា</strong>
+							</div>
+							<div class="meta-cell">
+								<span class="meta-label">លទ្ធផលជាប់ស្តង់ដា (≥ ២៤៥ / ៧០%)</span>
+								<strong id="bannerPassStatus" class="status-text">កំពុងបំពេញទិន្នន័យ</strong>
+							</div>
+						</div>
+					</section>
 
 					<div class="stats-grid">
 						<article class="stat-card progress-card">
 							<div class="stat-head">
-								<span>វឌ្ឍនភាពវាយតម្លៃ</span
-								><span class="trend good">+៨%</span>
+								<span>វឌ្ឍនភាពវាយតម្លៃ</span>
+								<span class="trend good" id="progressPercentBadge">0%</span>
 							</div>
 							<div class="progress-body">
-								<div class="ring" style="--progress: 72">
-									<span>72%</span>
+								<div class="ring" id="progressRing" style="--progress: 0">
+									<span id="progressRingLabel">0%</span>
 								</div>
 								<div>
-									<strong id="completedCount">51 / 70</strong
-									><span>សូចនាករបានបញ្ចប់</span>
+									<strong id="completedCount">0 / 70</strong>
+									<span>សូចនាកររងបានឆ្លើយ</span>
 								</div>
 							</div>
 						</article>
+
 						<article class="stat-card">
 							<div class="stat-head">
-								<span>ពិន្ទុសរុប</span
-								><span class="icon-well green"
-									><svg viewBox="0 0 24 24">
+								<span>ពិន្ទុសរុប (អតិបរមា ៣៥០)</span>
+								<span class="icon-well green">
+									<svg viewBox="0 0 24 24">
 										<path
 											d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6Z"
-										/></svg
-								></span>
+										/>
+									</svg>
+								</span>
 							</div>
 							<div class="metric">
-								<strong id="averageScore">4.2</strong
-								><small>/ 5.0</small>
+								<strong id="totalScoreValue">0</strong>
+								<small>/ 350 (<span id="totalScorePercent">0%</span>)</small>
 							</div>
-							<div class="meter"><i style="width: 84%"></i></div>
+							<div class="meter">
+								<i id="totalScoreMeter" style="width: 0%"></i>
+							</div>
 						</article>
+
 						<article class="stat-card">
 							<div class="stat-head">
-								<span>ឯកសារភស្តុតាង</span
-								><span class="icon-well blue"
-									><svg viewBox="0 0 24 24">
+								<span>បណ្ណសារភស្តុតាង (២៩ ថត)</span>
+								<span class="icon-well blue">
+									<svg viewBox="0 0 24 24">
 										<path
 											d="M14 2H6a2 2 0 0 0-2 2v16h16V8l-6-6Zm0 2.5L17.5 8H14V4.5ZM8 12h8v2H8v-2Zm0 4h8v2H8v-2Z"
-										/></svg
-								></span>
+										/>
+									</svg>
+								</span>
 							</div>
 							<div class="metric">
-								<strong id="documentCount">38</strong
-								><small>ឯកសារ</small>
+								<strong id="foldersCoveredCount">0 / 29</strong>
+								<small>ថត (<span id="documentCount">0</span> ឯកសារ)</small>
 							</div>
 							<p class="stat-note">
-								<span class="dot amber"></span>៦
-								ឯកសាររង់ចាំផ្ទៀងផ្ទាត់
+								<span class="dot amber"></span>ថតទី១-២៦ សូចនាករ + ថតទី២៧-២៩ សំណុំដាក់ស្នើ
 							</p>
 						</article>
+
 						<article class="stat-card">
 							<div class="stat-head">
-								<span>ប្រធានបទដែលត្រូវកែ</span
-								><span class="icon-well red"
-									><svg viewBox="0 0 24 24">
+								<span>ត្រូវបំពេញ ឬកែលម្អ (&lt; ៣ពិន្ទុ)</span>
+								<span class="icon-well red">
+									<svg viewBox="0 0 24 24">
 										<path
 											d="M12 2 1 21h22L12 2Zm1 14h-2v2h2v-2Zm0-6h-2v4h2V10Z"
-										/></svg
-								></span>
+										/>
+									</svg>
+								</span>
 							</div>
 							<div class="metric">
-								<strong id="needsAttention">4</strong
-								><small>សូចនាករ</small>
+								<strong id="needsAttention">70</strong>
+								<small>សូចនាករ</small>
 							</div>
 							<p class="stat-note">
-								<span class="dot red-dot"></span
-								>ត្រូវបំពេញក្នុងរយៈពេល ១៤ថ្ងៃ
+								<button class="inline-link-btn" id="jumpWeakBtn" type="button">
+									<span class="dot red-dot"></span>ចុចមើលសូចនាករត្រូវកែលម្អ →
+								</button>
 							</p>
 						</article>
 					</div>
@@ -196,196 +296,442 @@
 						<article class="panel standards-panel">
 							<div class="panel-header">
 								<div>
-									<h2>ស្តង់ដាវាយតម្លៃ</h2>
-									<p>វឌ្ឍនភាពតាម ៣ ស្តង់ដាសំខាន់</p>
+									<h2>ស្តង់ដាវាយតម្លៃទាំង ៥</h2>
+									<p>សរុប ២៦ សូចនាករគន្លឹះ និង ៧០ សូចនាកររង (ចុចលើស្តង់ដាដើម្បីវាយតម្លៃ)</p>
 								</div>
 								<button
 									class="text-button"
 									data-view-link="standards"
+									type="button"
 								>
-									មើលទាំងអស់ →
+									មើលទាំង ៧០ សូចនាករ →
 								</button>
 							</div>
-							<div
-								id="standardCards"
-								class="standard-cards"
-							></div>
+							<div id="standardCards" class="standard-cards five-cols"></div>
 						</article>
+
 						<article class="panel recent-panel">
 							<div class="panel-header">
 								<div>
 									<h2>សកម្មភាពថ្មីៗ</h2>
-									<p>បច្ចុប្បន្នភាពចុងក្រោយ</p>
+									<p>កំណត់ត្រាវាយតម្លៃ និងឯកសារ AI</p>
 								</div>
 							</div>
-							<div class="activity-list">
-								<div class="activity">
-									<div class="activity-icon upload">
-										<svg viewBox="0 0 24 24">
-											<path
-												d="M11 16V7.83L8.41 10.41 7 9l5-5 5 5-1.41 1.41L13 7.83V16h-2Zm-7 4v-2h16v2H4Z"
-											/>
-										</svg>
-									</div>
-									<div>
-										<strong
-											>បានផ្ទុករបាយការណ៍សរុបឆ្នាំ</strong
-										><span>ឯកសារភស្តុតាង • ៣០ នាទីមុន</span>
-									</div>
-								</div>
-								<div class="activity">
-									<div class="activity-icon check">
-										<svg viewBox="0 0 24 24">
-											<path
-												d="m9 16.17-3.59-3.58L4 14l5 5L20 8l-1.41-1.41L9 16.17Z"
-											/>
-										</svg>
-									</div>
-									<div>
-										<strong>បានផ្ទៀងផ្ទាត់ស្តង់ដាទី១</strong
-										><span
-											>ចំណុចលទ្ធផលសិក្សា • ម្សិលមិញ</span
-										>
-									</div>
-								</div>
-								<div class="activity">
-									<div class="activity-icon edit">
-										<svg viewBox="0 0 24 24">
-											<path
-												d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25ZM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83Z"
-											/>
-										</svg>
-									</div>
-									<div>
-										<strong>បានកែតម្រូវសូចនាករ ៦.១</strong
-										><span
-											>ការគ្រប់គ្រងគ្រូបង្រៀន •
-											២ថ្ងៃមុន</span
-										>
-									</div>
-								</div>
-							</div>
+							<div id="activityList" class="activity-list"></div>
 						</article>
 					</div>
 				</section>
 
+				<!-- VIEW 2: PLP-MSS 5-STEP 70-INDICATOR ASSESSMENT -->
 				<section id="standardsView" class="view">
 					<div class="page-heading">
 						<div>
-							<p class="eyebrow">តារាងវាយតម្លៃ</p>
-							<h1>ស្តង់ដាវាយតម្លៃ</h1>
+							<p class="eyebrow">ទម្រង់វាយតម្លៃ PLP-MSS ២០២៦-២០២៧</p>
+							<h1>ស្តង់ដាវាយតម្លៃទាំង ៥ (៧០ សូចនាកររង)</h1>
 						</div>
-						<button class="primary-button" id="exportButton">
-							នាំចេញ <span>↗</span>
-						</button>
+						<div class="heading-actions">
+							<button
+								class="secondary-button"
+								id="openFolderForStepBtn"
+								type="button"
+							>
+								📁 បើកថតឯកសារពាក់ព័ន្ធ
+							</button>
+							<button
+								class="primary-button"
+								id="exportButton"
+								type="button"
+							>
+								នាំចេញ CSV <span>↗</span>
+							</button>
+						</div>
 					</div>
+
+					<!-- 5-Step Stepper -->
+					<div class="stepper-panel" id="stepperPanel">
+						<div class="stepper-steps" id="stepperSteps"></div>
+						<div class="stepper-meta">
+							<strong id="stepperSummaryTitle">ជំហានទី ១ / ៥</strong>
+							<span id="stepperSummaryScore">0 / 0 ពិន្ទុ</span>
+						</div>
+					</div>
+
+					<!-- Filter Toolbar -->
 					<div class="toolbar">
-						<label class="search-box"
-							><svg viewBox="0 0 24 24">
+						<label class="search-box">
+							<svg viewBox="0 0 24 24">
 								<path
 									d="M9.5 3a6.5 6.5 0 1 0 4.03 11.6L18.5 19.5 20 18l-4.97-4.9A6.5 6.5 0 0 0 9.5 3Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z"
-								/></svg
-							><input
+								/>
+							</svg>
+							<input
 								id="searchInput"
 								type="search"
-								placeholder="ស្វែងរកសូចនាករ..."
-						/></label>
+								placeholder="ស្វែងរកសូចនាករ តាមលេខ ឬខ្លឹមសារ..."
+							/>
+						</label>
 						<select id="standardFilter">
-							<option value="all">ស្តង់ដាទាំងអស់</option>
+							<option value="all">ស្តង់ដាទាំង ៥</option>
+						</select>
+						<select id="folderWithinStepFilter">
+							<option value="all">ថត/សូចនាករគន្លឹះទាំងអស់</option>
+						</select>
+						<select id="statusFilter">
+							<option value="all">ស្ថានភាពទាំងអស់</option>
+							<option value="completed">បានឆ្លើយរួច</option>
+							<option value="pending">មិនទាន់ឆ្លើយ</option>
+							<option value="weak">ពិន្ទុទាប (&lt; ៣)</option>
 						</select>
 					</div>
-					<div class="table-panel">
-						<div class="table-head">
-							<span>លេខ</span><span>សូចនាករ</span
-							><span>មធ្យោបាយផ្ទៀងផ្ទាត់</span><span>ឯកសារ</span
-							><span>ពិន្ទុ</span><span></span>
-						</div>
-						<div id="indicatorTable" class="indicator-table"></div>
+
+					<!-- PLP-MSS Grouped Indicator Cards -->
+					<div id="plpIndicatorContainer" class="plp-container"></div>
+
+					<div class="stepper-footer" id="stepperFooter">
+						<button class="secondary-button" id="prevStepBtn" type="button">
+							← ជំហានមុន
+						</button>
+						<div class="step-bars" id="stepBars"></div>
+						<button class="primary-button" id="nextStepBtn" type="button">
+							ជំហានបន្ទាប់ <span>→</span>
+						</button>
 					</div>
 				</section>
 
+				<!-- VIEW 3: 29 EVIDENCE FOLDERS & AI DOCUMENT STUDIO -->
 				<section id="documentsView" class="view">
 					<div class="page-heading">
 						<div>
-							<p class="eyebrow">បណ្ណសារប្រព័ន្ធ</p>
-							<h1>ឯកសារភស្តុតាង</h1>
+							<p class="eyebrow">រចនាសម្ព័ន្ធបណ្ណសារ ២៩ ថត និងស្ទូឌីយោ AI</p>
+							<h1>ថតឯកសារទាំង ២៩ និង AI ផលិតភស្តុតាង</h1>
 						</div>
-						<button class="primary-button" id="uploadButton">
-							ផ្ទុកឯកសារ <span>+</span>
-						</button>
+						<div class="heading-actions">
+							<button
+								class="secondary-button"
+								id="uploadToFolderBtn"
+								type="button"
+							>
+								📎 ផ្ទុកឯកសារចូលថតនេះ
+							</button>
+							<button
+								class="primary-button"
+								id="newDocInEditorBtn"
+								type="button"
+							>
+								+ សរសេរឯកសារថ្មី
+							</button>
+						</div>
 					</div>
-					<div class="empty-panel">
-						<div class="empty-icon">📁</div>
-						<h2>គ្រប់គ្រងឯកសារភស្តុតាង</h2>
-						<p>
-							បង្ហាញ និងគ្រប់គ្រងឯកសារពាក់ព័ន្ធនឹងសូចនាករវាយតម្លៃ
-						</p>
-						<button class="secondary-button" id="uploadButton2">
-							ជ្រើសរើសឯកសារ
-						</button>
+
+					<div class="studio-layout">
+						<!-- Left: 29 Folders Sidebar -->
+						<aside class="folders-pane">
+							<div class="folders-pane-head">
+								<strong>ថតទាំង ២៩ (ថតទី ១–២៩)</strong>
+								<input
+									type="search"
+									id="folderSearchInput"
+									placeholder="ស្វែងរកថត..."
+								/>
+								<div class="folder-scope-tabs" id="folderScopeTabs">
+									<button class="scope-tab active" data-scope="all" type="button">ទាំង ២៩</button>
+									<button class="scope-tab" data-scope="1" type="button">ស១</button>
+									<button class="scope-tab" data-scope="2" type="button">ស២</button>
+									<button class="scope-tab" data-scope="3" type="button">ស៣</button>
+									<button class="scope-tab" data-scope="4" type="button">ស៤</button>
+									<button class="scope-tab" data-scope="5" type="button">ស៥</button>
+									<button class="scope-tab" data-scope="0" type="button">សំណុំ ២៧-២៩</button>
+								</div>
+							</div>
+							<div id="folderTreeList" class="folder-tree-list"></div>
+						</aside>
+
+						<!-- Right: Active Folder + AI Studio + Saved Documents -->
+						<div class="studio-main">
+							<section class="active-folder-card" id="activeFolderHeader"></section>
+
+							<section class="ai-workspace-card">
+								<div class="ai-tabs" id="aiStudioTabs">
+									<button class="ai-tab active" data-ai-tab="generate" type="button">
+										✨ ផលិតឯកសារដោយ AI
+									</button>
+									<button class="ai-tab" data-ai-tab="search" type="button">
+										🔍 ស្វែងរកទម្រង់គំរូ Online
+									</button>
+									<button class="ai-tab" data-ai-tab="editor" type="button">
+										📝 កែសម្រួល និងកែអក្ខរាវិរុទ្ធ
+									</button>
+								</div>
+
+								<!-- AI Tab 1: Generate Official School Evidence -->
+								<div class="ai-tab-panel active" id="aiTabGenerate">
+									<div class="ai-form-grid">
+										<div>
+											<label class="field-label" for="aiIndicatorSelect">សូចនាកររងគោលដៅ (ក្នុងថតនេះ)</label>
+											<select id="aiIndicatorSelect"></select>
+										</div>
+										<div>
+											<label class="field-label" for="aiDocTypeSelect">ប្រភេទឯកសារភស្តុតាង</label>
+											<select id="aiDocTypeSelect">
+												<option value="របាយការណ៍លទ្ធផលការងារ">របាយការណ៍លទ្ធផលការងារ</option>
+												<option value="លិខិតបង្គាប់ការ">លិខិតបង្គាប់ការ</option>
+												<option value="លិខិតឧទ្ទេសនាម">លិខិតឧទ្ទេសនាម</option>
+												<option value="ផែនការសកម្មភាពប្រចាំឆ្នាំ">ផែនការសកម្មភាពប្រចាំឆ្នាំ</option>
+												<option value="កំណត់ហេតុប្រជុំ">កំណត់ហេតុប្រជុំ</option>
+												<option value="បញ្ជីវត្តមាន និងស្ថិតិ">បញ្ជីវត្តមាន និងស្ថិតិ</option>
+												<option value="ដីកាសម្រេចទទួលស្គាល់ គ.គ.ស.">ដីកាសម្រេចទទួលស្គាល់ គ.គ.ស.</option>
+												<option value="ពាក្យស្នើសុំវាយតម្លៃសាលាគំរូ">ពាក្យស្នើសុំវាយតម្លៃសាលាគំរូ</option>
+												<option value="របាយការណ៍ស្វ័យរង្វាយតម្លៃសាលាបឋមសិក្សា">របាយការណ៍ស្វ័យរង្វាយតម្លៃសាលាបឋមសិក្សា</option>
+												<option value="កិច្ចព្រមព្រៀង និងបទបញ្ជាផ្ទៃក្នុង">កិច្ចព្រមព្រៀង និងបទបញ្ជាផ្ទៃក្នុង</option>
+											</select>
+										</div>
+									</div>
+
+									<div class="ai-indicator-context" id="aiSelectedIndicatorContext"></div>
+
+									<label class="field-label" for="aiCustomPrompt">ព័ត៌មានបន្ថែម ឬតួលេខជាក់ស្តែងរបស់សាលា (ជាជម្រើស)</label>
+									<textarea
+										id="aiCustomPrompt"
+										rows="3"
+										placeholder="ឧ. បញ្ចូលចំនួនសិស្សថ្នាក់ទី១ ១២០នាក់ ស្រី ៦២នាក់ កាលបរិច្ឆេទប្រជុំ ឈ្មោះគ្រូទទួលបន្ទុក..."
+									></textarea>
+
+									<div class="ai-action-row">
+										<label class="checkbox-inline">
+											<input type="checkbox" id="aiUseWebSearchCheckbox" checked />
+											<span>ប្រើ Google Search ស្វែងរកគំរូផ្លូវការ MoEYS ២០២៦-២០២៧ មុនផលិត</span>
+										</label>
+										<button class="primary-button" id="runGenerateDocBtn" type="button">
+											✨ ផលិតឯកសារបញ្ចូលក្នុងថតនេះ
+										</button>
+									</div>
+								</div>
+
+								<!-- AI Tab 2: Online Search & Template Research -->
+								<div class="ai-tab-panel" id="aiTabSearch">
+									<div class="search-ai-bar">
+										<input
+											type="text"
+											id="aiSearchQueryInput"
+											placeholder="ឧ. ទម្រង់ពាក្យស្នើសុំវាយតម្លៃសាលាគំរូ 2026-2027 ឬ គោលការណ៍ គ.គ.ស. ក្រសួងអប់រំ..."
+										/>
+										<button class="primary-button" id="runSearchTemplatesBtn" type="button">
+											🔍 ស្វែងរកតាមអនឡាញ
+										</button>
+									</div>
+									<div class="search-quick-chips">
+										<button class="chip-btn" type="button" data-search-preset="លក្ខខណ្ឌ និងទម្រង់ពាក្យស្នើសុំវាយតម្លៃសាលាបឋមសិក្សាគំរូ ២០២៦-២០២៧ MoEYS">ទម្រង់ស្នើសុំ ២០២៦-២០២៧</button>
+										<button class="chip-btn" type="button" data-search-preset="គោលការណ៍ណែនាំ ដីកាសម្រេចទទួលស្គាល់គណៈកម្មការគ្រប់គ្រងសាលារៀន គ.គ.ស.">ដីកា គ.គ.ស.</button>
+										<button class="chip-btn" type="button" data-search-preset="វិធីសាស្ត្រធ្វើតេស្តអំណានថ្នាក់ទី៣ និងគណិតវិទ្យា ស្តង់ដាសាលារៀនគំរូ កម្ពុជា">តេស្តអំណាន និងគណិត</button>
+										<button class="chip-btn" type="button" data-search-preset="របាយការណ៍ហិរញ្ញវត្ថុសាធារណៈ SOF និងគណនេយ្យភាពសាលារៀន ក្រសួងអប់រំ">ថវិកា SOF និងគណនេយ្យភាព</button>
+									</div>
+									<div id="aiSearchResultBox" class="ai-result-box" hidden>
+										<div class="ai-result-head">
+											<strong>លទ្ធផលស្វែងរកពីអនឡាញ</strong>
+											<button class="secondary-button compact-btn" id="useSearchInGenBtn" type="button">
+												ប្រើលទ្ធផលនេះផលិតឯកសារ →
+											</button>
+										</div>
+										<div id="aiSearchAnswerText" class="ai-answer-content"></div>
+										<div id="aiSearchCitations" class="citations-list"></div>
+									</div>
+								</div>
+
+								<!-- AI Tab 3: Document Editor + Khmer Spellchecker -->
+								<div class="ai-tab-panel" id="aiTabEditor">
+									<div class="ai-form-grid">
+										<div>
+											<label class="field-label" for="docTitleInput">ចំណងជើងឯកសារ</label>
+											<input
+												type="text"
+												id="docTitleInput"
+												placeholder="បញ្ចូលចំណងជើងឯកសារ..."
+											/>
+										</div>
+										<div>
+											<label class="field-label" for="docTargetIndicatorSelect">ភ្ជាប់ទៅសូចនាករ</label>
+											<select id="docTargetIndicatorSelect"></select>
+										</div>
+									</div>
+									<div class="editor-toolbar">
+										<button class="secondary-button compact-btn" id="runSpellcheckBtn" type="button">
+											✓ ពិនិត្យ និងកែអក្ខរាវិរុទ្ធខ្មែរ (AI)
+										</button>
+										<button class="secondary-button compact-btn" id="undoSpellcheckBtn" type="button" hidden>
+											↩ ត្រឡប់អត្ថបទដើម
+										</button>
+										<button class="secondary-button compact-btn" id="previewEditorDocBtn" type="button">
+											🖨️ មើលទម្រង់បោះពុម្ព
+										</button>
+										<button class="secondary-button compact-btn" id="downloadWordDocBtn" type="button">
+											📄 ទាញយក Word (.doc)
+										</button>
+										<button class="primary-button compact-btn" id="saveEditorDocBtn" type="button">
+											💾 រក្សាទុកចូលថត
+										</button>
+									</div>
+									<div id="spellcheckFeedbackBox" class="spellcheck-box" hidden></div>
+									<textarea
+										id="docContentInput"
+										rows="14"
+										class="doc-editor-textarea"
+										placeholder="ខ្លឹមសារឯកសារដែល AI ផលិត ឬដែលអ្នកសរសេរនឹងបង្ហាញនៅទីនេះ..."
+									></textarea>
+									<div id="editorCitationsBox" class="citations-list"></div>
+								</div>
+							</section>
+
+							<!-- Saved Documents List inside Selected Folder -->
+							<section class="folder-docs-panel">
+								<div class="panel-header">
+									<div>
+										<h2 id="folderDocsHeading">ឯកសារក្នុងថតនេះ</h2>
+										<p id="folderDocsSubheading">ឯកសារដែលបានផលិតដោយ AI និងឯកសារដែលបានផ្ទុក</p>
+									</div>
+									<button class="secondary-button compact-btn" id="viewAllArchiveToggleBtn" type="button">
+										មើលឯកសារទាំង ២៩ ថត
+									</button>
+								</div>
+								<div id="folderDocsList" class="folder-docs-list"></div>
+							</section>
+						</div>
 					</div>
 				</section>
 
+				<!-- VIEW 4: OFFICIAL APPENDIX II & III REPORT -->
 				<section id="reportsView" class="view">
 					<div class="page-heading">
 						<div>
-							<p class="eyebrow">សรุបលទ្ធផល</p>
-							<h1>របាយការណ៍វាយតម្លៃ</h1>
+							<p class="eyebrow">ឧបសម្ព័ន្ធទី២ និងទី៣ របស់ក្រសួងអប់រំ យុវជន និងកីឡា</p>
+							<h1>របាយការណ៍ស្វ័យរង្វាយតម្លៃសាលាបឋមសិក្សាគំរូ</h1>
 						</div>
-						<button class="primary-button" id="printButton">
-							បោះពុម្ពរបាយការណ៍ <span>↗</span>
-						</button>
+						<div class="heading-actions">
+							<button class="secondary-button" id="aiNarrativeBtn" type="button">
+								✨ AI សរសេរការវិភាគលទ្ធផល
+							</button>
+							<button class="secondary-button" id="backupJsonBtn" type="button">
+								💾 បម្រុងទុក JSON
+							</button>
+							<button class="secondary-button" id="restoreJsonBtn" type="button">
+								📂 ផ្ទុក JSON
+							</button>
+							<button class="primary-button" id="printButton" type="button">
+								បោះពុម្ព / PDF <span>↗</span>
+							</button>
+						</div>
 					</div>
-					<div class="empty-panel">
-						<div class="empty-icon">📊</div>
-						<h2>របាយការណ៍សង្ខេបកំពុងត្រៀម</h2>
-						<p>
-							របាយការណ៍នឹងរួមបញ្ចូលពិន្ទុ សតិប្បធាន
-							និងការណែនាំកែលម្អ
-						</p>
-					</div>
+
+					<div id="officialReportContainer" class="report-sheet"></div>
 				</section>
 			</div>
 		</main>
 
-		<div class="modal-backdrop" id="modalBackdrop" hidden>
-			<div
-				class="modal"
-				role="dialog"
-				aria-modal="true"
-				aria-labelledby="modalTitle"
-			>
-				<button class="modal-close" id="modalClose" aria-label="Close">
-					×
-				</button>
-				<p class="eyebrow">កំណត់លទ្ធផល</p>
-				<h2 id="modalTitle">សូចនាករ</h2>
-				<div class="modal-indicator" id="modalIndicator"></div>
-				<label class="field-label">ពិន្ទុវាយតម្លៃ</label>
-				<div class="score-options" id="scoreOptions">
-					<button data-score="5">5</button
-					><button data-score="4">4</button
-					><button data-score="3">3</button
-					><button data-score="2">2</button
-					><button data-score="1">1</button
-					><button data-score="0">0</button>
+		<!-- School Profile Settings Modal -->
+		<div class="modal-backdrop" id="schoolModalBackdrop" hidden>
+			<div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="schoolModalTitle">
+				<button class="modal-close" id="schoolModalClose" aria-label="Close">×</button>
+				<p class="eyebrow">ព័ត៌មានសាលារៀន (ឧបសម្ព័ន្ធទី១)</p>
+				<h2 id="schoolModalTitle">កំណត់ព័ត៌មានសាលាបឋមសិក្សាគំរូ</h2>
+				<div class="form-two-cols">
+					<div>
+						<label class="field-label" for="inputSchoolName">ឈ្មោះសាលាបឋមសិក្សា</label>
+						<input id="inputSchoolName" type="text" placeholder="ឧ. សាលាបឋមសិក្សា រោគ" />
+					</div>
+					<div>
+						<label class="field-label" for="inputSchoolCode">លេខកូដសាលា (EMIS)</label>
+						<input id="inputSchoolCode" type="text" placeholder="ឧ. 01030401017" />
+					</div>
+					<div>
+						<label class="field-label" for="inputProvince">ខេត្ត / រាជធានី</label>
+						<input id="inputProvince" type="text" placeholder="ឧ. បន្ទាយមានជ័យ" />
+					</div>
+					<div>
+						<label class="field-label" for="inputDistrict">ស្រុក / ក្រុង / ខណ្ឌ</label>
+						<input id="inputDistrict" type="text" placeholder="ឧ. ភ្នំស្រុក" />
+					</div>
+					<div>
+						<label class="field-label" for="inputCommune">ឃុំ / សង្កាត់</label>
+						<input id="inputCommune" type="text" placeholder="ឧ. ស្ពានស្រែង" />
+					</div>
+					<div>
+						<label class="field-label" for="inputAcademicYear">ឆ្នាំសិក្សា</label>
+						<input id="inputAcademicYear" type="text" value="2026-2027" />
+					</div>
+					<div>
+						<label class="field-label" for="inputPrincipalName">ឈ្មោះនាយក/នាយិកាសាលា</label>
+						<input id="inputPrincipalName" type="text" placeholder="ឈ្មោះពេញនាយកសាលា" />
+					</div>
+					<div>
+						<label class="field-label" for="inputPrincipalPhone">លេខទូរសព្ទទំនាក់ទំនង</label>
+						<input id="inputPrincipalPhone" type="text" placeholder="ឧ. 012 345 678" />
+					</div>
+					<div>
+						<label class="field-label" for="inputEvaluatorName">អ្នកទទួលបន្ទុកវាយតម្លៃ</label>
+						<input id="inputEvaluatorName" type="text" placeholder="ឈ្មោះអ្នកវាយតម្លៃ" />
+					</div>
 				</div>
-				<label class="field-label" for="noteInput">កំណត់ចំណាំ</label>
-				<textarea
-					id="noteInput"
-					rows="4"
-					placeholder="បន្ថែមមតិយោបល់..."
-				></textarea>
 				<div class="modal-actions">
-					<button class="secondary-button" id="cancelModal">
-						បោះបង់</button
-					><button class="primary-button" id="saveModal">
-						រក្សាទុក
-					</button>
+					<button class="secondary-button" id="cancelSchoolModal" type="button">បោះបង់</button>
+					<button class="primary-button" id="saveSchoolModal" type="button">រក្សាទុកព័ត៌មានសាលា</button>
 				</div>
 			</div>
 		</div>
-		<input type="file" id="fileInput" hidden multiple />
+
+		<!-- Official Document Print / Preview Modal -->
+		<div class="modal-backdrop" id="docPreviewBackdrop" hidden>
+			<div class="modal modal-xl" role="dialog" aria-modal="true" aria-labelledby="previewDocHeading">
+				<button class="modal-close" id="docPreviewClose" aria-label="Close">×</button>
+				<div class="preview-toolbar">
+					<div>
+						<p class="eyebrow" id="previewDocMeta">ឯកសារភស្តុតាង</p>
+						<h2 id="previewDocHeading">មើលទម្រង់ឯកសារ</h2>
+					</div>
+					<div class="heading-actions">
+						<button class="secondary-button compact-btn" id="previewDownloadWordBtn" type="button">📄 ទាញយក Word</button>
+						<button class="primary-button compact-btn" id="previewPrintBtn" type="button">🖨️ បោះពុម្ព / PDF</button>
+					</div>
+				</div>
+				<div id="docPreviewPaper" class="official-paper"></div>
+			</div>
+		</div>
+
+		<!-- Manual Guide Modal -->
+		<div class="modal-backdrop" id="guideModalBackdrop" hidden>
+			<div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle">
+				<button class="modal-close" id="guideModalClose" aria-label="Close">×</button>
+				<p class="eyebrow">គោលការណ៍ណែនាំ MoEYS ២០២៦-២០២៧</p>
+				<h2 id="guideModalTitle">ស្តង់ដាសាលាបឋមសិក្សាគំរូ ៥ ស្តង់ដា • ២៩ ថត • ៧០ សូចនាករ</h2>
+				<div class="guide-grid">
+					<div class="guide-box">
+						<strong>រចនាសម្ព័ន្ធពិន្ទុ (អតិបរមា ៣៥០ ពិន្ទុ)</strong>
+						<ul>
+							<li>ស្តង់ដាទី១៖ លទ្ធផលសិក្សារបស់សិស្ស — ៥ សូចនាករគន្លឹះ / ១១ សូចនាកររង (៥៥ ពិន្ទុ)</li>
+							<li>ស្តង់ដាទី២៖ ការបង្រៀន និងរៀន — ៩ សូចនាករគន្លឹះ / ៣០ សូចនាកររង (១៥០ ពិន្ទុ)</li>
+							<li>ស្តង់ដាទី៣៖ ការចូលរួមរបស់សហគមន៍ — ៣ សូចនាករគន្លឹះ / ៦ សូចនាកររង (៣០ ពិន្ទុ)</li>
+							<li>ស្តង់ដាទី៤៖ អភិបាលកិច្ចសាលារៀន — ៦ សូចនាករគន្លឹះ / ១៧ សូចនាកររង (៨៥ ពិន្ទុ)</li>
+							<li>ស្តង់ដាទី៥៖ គណនេយ្យភាពរបស់សាលារៀន — ៣ សូចនាករគន្លឹះ / ៦ សូចនាកររង (៣០ ពិន្ទុ)</li>
+							<li>លក្ខខណ្ឌជាប់ស្តង់ដា៖ <strong>≥ ៧០% (យ៉ាងតិច ២៤៥ / ៣៥០ ពិន្ទុ)</strong></li>
+						</ul>
+					</div>
+					<div class="guide-box">
+						<strong>រចនាសម្ព័ន្ធថតឯកសារទាំង ២៩</strong>
+						<ul>
+							<li><strong>ថតទី ១–២៦៖</strong> ភស្តុតាងតាមសូចនាករគន្លឹះទាំង ២៦ ក្នុងស្តង់ដាទាំង ៥</li>
+							<li><strong>ថតទី ២៧៖</strong> ពាក្យស្នើសុំវាយតម្លៃ និងរបាយការណ៍ស្វ័យរង្វាយតម្លៃ (០៣ច្បាប់)</li>
+							<li><strong>ថតទី ២៨៖</strong> បញ្ជីវត្តមានប្រជុំ និងដីកាសម្រេចទទួលស្គាល់ គ.គ.ស. (០៣ច្បាប់)</li>
+							<li><strong>ថតទី ២៩៖</strong> រូបថតសន្លឹក ឬវីដេអូ ទីតាំង ទីធ្លា បន្ទប់រៀន និងសកម្មភាព</li>
+						</ul>
+					</div>
+				</div>
+				<div class="modal-actions">
+					<button class="primary-button" id="closeGuideBtn" type="button">យល់ព្រម</button>
+				</div>
+			</div>
+		</div>
+
+		<div id="toastContainer" class="toast-container" aria-live="polite"></div>
+		<input type="file" id="fileInput" hidden multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg,.webp,.txt" />
+		<input type="file" id="jsonRestoreInput" hidden accept=".json,application/json" />
 		<script src="app.js"></script>
 	</body>
 </html>

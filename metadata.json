@@ -1,0 +1,8 @@
+{
+  "name": "ស្តង់ដាសាលាបឋមសិក្សាគំរូ PLP-MSS ២០២៦-២០២៧",
+  "description": "ប្រព័ន្ធស្វ័យវាយតម្លៃស្តង់ដាសាលាបឋមសិក្សាគំរូ ៥ ស្តង់ដា ២៩ ថត និង ៧០ សូចនាករ ភ្ជាប់ AI ស្វែងរក ផលិតឯកសារភស្តុតាង និងកែអក្ខរាវិរុទ្ធខ្មែរ។",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
